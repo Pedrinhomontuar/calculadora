@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculadora {
+  background-color: #16213e;
+  border-radius: 16px;
+  padding: 24px;
+  width: 320px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/*display*/
+.display {
+  background-color: #0f3460;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+#expressao {
+  display: block;
+  font-size: 0.9rem;
+  color: #aaa;
+  min-height: 20px;
+  margin-bottom: 8px;
+}
+
+#resultado {
+  display: block;
+  font-size: 2rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+/*botões*/
+.botoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  padding: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.numero {
+  background-color: #1a1a2e;
+  color: #fff;
+}
+
+.operador {
+  background-color: #6c63ff;
+  color: #fff;
+}
+
+.limpar {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.igual {
+  background-color: #2ecc71;
+  color: #fff;
+  grid-row: span 2;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
